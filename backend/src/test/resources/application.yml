@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+
+app:
+  jwt:
+    secret: test-secret-key-that-is-long-enough-for-hs256-signing
+    expiration-ms: 3600000
+  cors:
+    allowed-origins: http://localhost:5173
+  brand:
+    name: FreshTrack
+    app-url: http://localhost:5173
+  google:
+    client-id: test-client-id.apps.googleusercontent.com
+  phone:
+    default-country-code: "+91"
+  expiry:
+    default-threshold-days: 3
+  notifications:
+    cron: "-"
+    quiet-start-hour: 22
+    quiet-end-hour: 7
+    email:
+      enabled: false
+      from: test@localhost

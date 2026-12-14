@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Backend (Spring Boot)",
+      "request": "launch",
+      "mainClass": "com.foodexpiry.FoodExpiryApplication",
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        // Change these to match YOUR MySQL install
+        "DB_USERNAME": "root",
+        "DB_PASSWORD": "root@123",
+
+        // Email alerts are off by default. To see alert emails locally, run Mailpit
+        // (https://mailpit.axllent.org) and set EMAIL_ENABLED to "true".
+        "EMAIL_ENABLED": "false",
+        "MAIL_HOST": "localhost",
+        "MAIL_PORT": "1025",
+        "MAIL_SMTP_AUTH": "false",
+        "MAIL_STARTTLS": "false"
+      }
+    }
+  ]
+}
